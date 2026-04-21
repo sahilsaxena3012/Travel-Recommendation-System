@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us — Wanderlust</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ====== NAVIGATION ====== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">✦</span> Wanderlust
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link active">About Us</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+            </ul>
+            <div class="nav-search">
+                <input type="text" id="searchInput" class="search-input"
+                    placeholder="Search beaches, temples, countries…" />
+                <button class="btn-search" id="searchBtn" onclick="handleSearch()">Search</button>
+                <button class="btn-clear" id="clearBtn" onclick="handleClear()">Clear</button>
+            </div>
+            <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="mobile-search">
+                <input type="text" id="mobileSearchInput" class="search-input" placeholder="Search…" />
+                <button class="btn-search" onclick="handleSearch(true)">Search</button>
+                <button class="btn-clear" onclick="handleClear()">Clear</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ====== PAGE HERO ====== -->
+    <section class="page-hero">
+        <div class="page-hero-content">
+            <p class="hero-eyebrow">Our Story</p>
+            <h1 class="page-hero-title">About Wanderlust</h1>
+            <p class="page-hero-subtitle">A passionate team dedicated to making travel discovery effortless and
+                inspiring.</p>
+        </div>
+    </section>
+
+    <!-- ====== MISSION ====== -->
+    <section class="about-mission">
+        <div class="container">
+            <div class="mission-grid">
+                <div class="mission-text">
+                    <p class="section-eyebrow">Who We Are</p>
+                    <h2>Travel Should Be <em>Discovered</em>, Not Searched</h2>
+                    <p>Wanderlust was born from a simple frustration — travel information is scattered, overwhelming,
+                        and often uninspiring. We set out to build a platform that curates the world's most
+                        extraordinary destinations into a clean, beautiful, and intuitive experience.</p>
+                    <p>Whether you dream of crystal-clear beaches, ancient temple complexes, or entire countries you've
+                        never heard of, Wanderlust surfaces the right place at the right moment.</p>
+                </div>
+                <div class="mission-image">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=700&q=80"
+                        alt="Travellers exploring the world" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== VALUES ====== -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">What Drives Us</p>
+                <h2 class="section-title">Our Core Values</h2>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">🌍</div>
+                    <h3>Authenticity</h3>
+                    <p>Every destination we feature is hand-researched and curated for genuine travel value — not
+                        sponsored filler.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">✨</div>
+                    <h3>Inspiration</h3>
+                    <p>We don't just list places — we tell stories that make you reach for your passport immediately.
+                    </p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">♻️</div>
+                    <h3>Responsibility</h3>
+                    <p>We champion sustainable, respectful travel that benefits both travellers and local communities.
+                    </p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🔍</div>
+                    <h3>Simplicity</h3>
+                    <p>Powerful search and clean design means you find what you need without the noise.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== TEAM ====== -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">The People Behind the Platform</p>
+                <h2 class="section-title">Meet the Team</h2>
+                <p class="section-subtitle">A small but mighty crew of travellers, designers, and developers.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-avatar"
+                        style="background-image:url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&q=80')">
+                    </div>
+                    <h4>Sofia Reyes</h4>
+                    <p class="team-role">Co-Founder & CEO</p>
+                    <p class="team-bio">Backpacked through 40 countries before founding Wanderlust. Believes every trip
+                        changes you forever.</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar"
+                        style="background-image:url('https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&q=80')">
+                    </div>
+                    <h4>Marcus Chen</h4>
+                    <p class="team-role">Head of Product</p>
+                    <p class="team-bio">Former UX lead at a major travel app. Obsessed with removing friction from
+                        discovery.</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar"
+                        style="background-image:url('https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=300&q=80')">
+                    </div>
+                    <h4>Priya Nair</h4>
+                    <p class="team-role">Head of Content</p>
+                    <p class="team-bio">Travel journalist turned digital storyteller. Has never met a temple she didn't
+                        want to explore.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== TEAM GUIDELINES ====== -->
+    <section class="guidelines-section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">For Our Team</p>
+                <h2 class="section-title">Team Guidelines & Instructions</h2>
+                <p class="section-subtitle">How we work together to keep Wanderlust excellent.</p>
+            </div>
+            <div class="guidelines-grid">
+                <div class="guideline-block">
+                    <h3>📁 Content Standards</h3>
+                    <ul>
+                        <li>All destination descriptions must be original — no copying from third-party sites.</li>
+                        <li>Images must be sourced from licensed libraries (Unsplash, licensed photographers) or owned
+                            by Wanderlust.</li>
+                        <li>Every entry must include: name, location, a 2–3 sentence description, and a high-quality
+                            image (min 800px wide).</li>
+                        <li>Descriptions should be evocative and informative — write for a curious traveller, not a
+                            search engine.</li>
+                    </ul>
+                </div>
+                <div class="guideline-block">
+                    <h3>🛠️ Development Workflow</h3>
+                    <ul>
+                        <li>All new features must be developed on a dedicated branch and reviewed before merging to
+                            <code>main</code>.</li>
+                        <li>The <code>travel_recommendation_api.json</code> file is the single source of truth for
+                            destination data — never hardcode content into HTML.</li>
+                        <li>Test search functionality across all three categories (beaches, temples, countries) before
+                            each release.</li>
+                        <li>Ensure mobile responsiveness at 375px, 768px, and 1280px breakpoints.</li>
+                    </ul>
+                </div>
+                <div class="guideline-block">
+                    <h3>🎨 Design System</h3>
+                    <ul>
+                        <li>Follow the CSS variable system defined in <code>style.css</code> — never introduce hardcoded
+                            hex values.</li>
+                        <li>Typography: Playfair Display for headings, DM Sans for body text.</li>
+                        <li>All interactive elements must have visible focus states for accessibility (WCAG AA).</li>
+                        <li>Maintain the established color palette: deep teal (<code>#0a4a6e</code>), warm gold
+                            (<code>#c9a84c</code>), and off-white (<code>#f5f0e8</code>).</li>
+                    </ul>
+                </div>
+                <div class="guideline-block">
+                    <h3>📢 Communication</h3>
+                    <ul>
+                        <li>Daily standups at 9:30 AM via the team Slack channel <code>#wanderlust-dev</code>.</li>
+                        <li>All bugs should be filed in GitHub Issues with clear reproduction steps and screenshots.
+                        </li>
+                        <li>User feedback is reviewed bi-weekly — check the <code>#user-feedback</code> channel for
+                            priorities.</li>
+                        <li>Questions about content or direction? Reach out to the Head of Content or Product directly.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">✦ Wanderlust</a>
+                    <p>Inspiring journeys, one destination at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="index.html">Beaches</a></li>
+                        <li><a href="index.html">Temples</a></li>
+                        <li><a href="index.html">Countries</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Wanderlust Travel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

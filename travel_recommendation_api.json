@@ -1,0 +1,71 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "Japan",
+      "capital": "Tokyo",
+      "description": "A land of ancient temples, futuristic cities, and serene landscapes. Japan offers an unparalleled blend of tradition and innovation, from Kyoto's bamboo groves to Tokyo's neon-lit skyline.",
+      "imageUrl": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80"
+    },
+    {
+      "id": 2,
+      "name": "Brazil",
+      "capital": "Brasília",
+      "description": "Home to the Amazon rainforest, vibrant carnival culture, and sun-soaked beaches. Brazil is a country of extraordinary natural beauty and infectious energy.",
+      "imageUrl": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&q=80"
+    },
+    {
+      "id": 3,
+      "name": "Australia",
+      "capital": "Canberra",
+      "description": "From the rugged Outback to the Great Barrier Reef, Australia captivates with its unique wildlife, dramatic landscapes, and laid-back coastal culture.",
+      "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80"
+    }
+  ],
+  "temples": [
+    {
+      "id": 1,
+      "name": "Angkor Wat",
+      "location": "Siem Reap, Cambodia",
+      "description": "The world's largest religious monument, Angkor Wat is a breathtaking 12th-century temple complex surrounded by moats and lush jungle. Its intricate bas-reliefs and towering spires are unmatched in grandeur.",
+      "imageUrl": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&q=80"
+    },
+    {
+      "id": 2,
+      "name": "Taj Mahal",
+      "location": "Agra, India",
+      "description": "A UNESCO World Heritage Site and one of the Seven Wonders of the World. This ivory-white marble mausoleum stands as the ultimate symbol of eternal love and Mughal architectural brilliance.",
+      "imageUrl": "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80"
+    },
+    {
+      "id": 3,
+      "name": "Kinkaku-ji (Golden Pavilion)",
+      "location": "Kyoto, Japan",
+      "description": "A Zen Buddhist temple whose top two floors are completely covered in gold leaf, reflecting magnificently on the surrounding mirror pond. One of Japan's most iconic and photographed landmarks.",
+      "imageUrl": "https://images.unsplash.com/photo-1578469645742-46cae010e5d4?w=800&q=80"
+    }
+  ],
+  "beaches": [
+    {
+      "id": 1,
+      "name": "Bora Bora",
+      "location": "French Polynesia",
+      "description": "Often called the 'Pearl of the Pacific', Bora Bora's impossibly turquoise lagoon, overwater bungalows, and lush volcanic peaks create the world's most iconic tropical paradise.",
+      "imageUrl": "https://images.unsplash.com/photo-1589197331516-4d84b72ebde3?w=800&q=80"
+    },
+    {
+      "id": 2,
+      "name": "Whitehaven Beach",
+      "location": "Queensland, Australia",
+      "description": "Stretching 7 kilometers through the Whitsunday Islands, this pristine beach boasts pure white silica sand and swirling tidal patterns that create a mesmerizing natural artwork visible from the sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80"
+    },
+    {
+      "id": 3,
+      "name": "Navagio Beach (Shipwreck Beach)",
+      "location": "Zakynthos, Greece",
+      "description": "Nestled between towering limestone cliffs, this secluded cove is home to a rusting shipwreck half-buried in brilliant white sand, lapped by the most electric blue waters in the Mediterranean.",
+      "imageUrl": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800&q=80"
+    }
+  ]
+}

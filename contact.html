@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us — Wanderlust</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ====== NAVIGATION ====== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">✦</span> Wanderlust
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
+            </ul>
+            <div class="nav-search">
+                <input type="text" id="searchInput" class="search-input"
+                    placeholder="Search beaches, temples, countries…" />
+                <button class="btn-search" id="searchBtn" onclick="handleSearch()">Search</button>
+                <button class="btn-clear" id="clearBtn" onclick="handleClear()">Clear</button>
+            </div>
+            <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="mobile-search">
+                <input type="text" id="mobileSearchInput" class="search-input" placeholder="Search…" />
+                <button class="btn-search" onclick="handleSearch(true)">Search</button>
+                <button class="btn-clear" onclick="handleClear()">Clear</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ====== PAGE HERO ====== -->
+    <section class="page-hero contact-hero">
+        <div class="page-hero-content">
+            <p class="hero-eyebrow">We'd Love to Hear From You</p>
+            <h1 class="page-hero-title">Contact Us</h1>
+            <p class="page-hero-subtitle">Questions, feedback, or partnership inquiries — our team is ready to help.</p>
+        </div>
+    </section>
+
+    <!-- ====== CONTACT SECTION ====== -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p class="contact-intro">Whether you've found a bug, want to suggest a destination, or are
+                        interested in partnering with us — drop us a line.</p>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Our Office</h4>
+                            <p>42 Explorer Avenue, Suite 7<br />San Francisco, CA 94105, USA</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p><a href="mailto:hello@wanderlust.travel">hello@wanderlust.travel</a></p>
+                            <p><a href="mailto:support@wanderlust.travel">support@wanderlust.travel</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 (415) 555-0182</p>
+                            <p class="contact-hours">Mon–Fri, 9 AM – 6 PM PST</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">💬</div>
+                        <div>
+                            <h4>Social Media</h4>
+                            <div class="social-links">
+                                <a href="#" class="social-link">Instagram</a>
+                                <a href="#" class="social-link">Twitter / X</a>
+                                <a href="#" class="social-link">LinkedIn</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <div class="form-card">
+                        <h3>Send Us a Message</h3>
+                        <p class="form-subtitle">We typically respond within 24 hours.</p>
+
+                        <div id="formSuccess" class="form-success" style="display:none;">
+                            <span class="success-icon">✓</span>
+                            <h4>Message Sent!</h4>
+                            <p>Thank you for reaching out. We'll get back to you within 24 hours.</p>
+                        </div>
+
+                        <form id="contactForm" class="contact-form" onsubmit="handleFormSubmit(event)">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name *</label>
+                                    <input type="text" id="firstName" name="firstName" placeholder="Sofia" required />
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name *</label>
+                                    <input type="text" id="lastName" name="lastName" placeholder="Reyes" required />
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="sofia@example.com" required />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="" disabled selected>Select a subject…</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="destination">Destination Suggestion</option>
+                                    <option value="bug">Bug Report</option>
+                                    <option value="partnership">Partnership / Press</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="5"
+                                    placeholder="Tell us what's on your mind…" required></textarea>
+                            </div>
+
+                            <div class="form-group form-checkbox">
+                                <input type="checkbox" id="newsletter" name="newsletter" />
+                                <label for="newsletter">Subscribe to our travel newsletter for inspiration and
+                                    deals</label>
+                            </div>
+
+                            <button type="submit" class="btn-submit">Send Message →</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== MAP PLACEHOLDER ====== -->
+    <section class="map-section">
+        <div class="map-placeholder">
+            <div class="map-overlay-text">
+                <span>🗺️</span>
+                <p>San Francisco, CA — Our Home Base</p>
+            </div>
+            <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=1400&q=80"
+                alt="San Francisco cityscape" class="map-img" />
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">✦ Wanderlust</a>
+                    <p>Inspiring journeys, one destination at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="index.html">Beaches</a></li>
+                        <li><a href="index.html">Temples</a></li>
+                        <li><a href="index.html">Countries</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Wanderlust Travel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wanderlust — Discover the World</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ====== NAVIGATION ====== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">✦</span> Wanderlust
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+            </ul>
+            <div class="nav-search">
+                <input type="text" id="searchInput" class="search-input"
+                    placeholder="Search beaches, temples, countries…" />
+                <button class="btn-search" id="searchBtn" onclick="handleSearch()">Search</button>
+                <button class="btn-clear" id="clearBtn" onclick="handleClear()">Clear</button>
+            </div>
+            <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <!-- Mobile menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="mobile-search">
+                <input type="text" id="mobileSearchInput" class="search-input" placeholder="Search…" />
+                <button class="btn-search" onclick="handleSearch(true)">Search</button>
+                <button class="btn-clear" onclick="handleClear()">Clear</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ====== HERO ====== -->
+    <section class="hero" id="heroSection">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Your Journey Starts Here</p>
+            <h1 class="hero-title">Discover <em>Extraordinary</em> Places</h1>
+            <p class="hero-subtitle">From sun-kissed beaches to ancient temples and vibrant countries — curated travel
+                recommendations for the curious soul.</p>
+            <div class="hero-cta">
+                <button class="btn-primary"
+                    onclick="document.getElementById('searchInput').focus(); document.getElementById('searchInput').scrollIntoView();">Start
+                    Exploring</button>
+                <a href="about.html" class="btn-ghost">Our Story →</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll to discover</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ====== SEARCH RESULTS ====== -->
+    <section class="results-section" id="resultsSection" style="display:none;">
+        <div class="container">
+            <div class="results-header">
+                <h2 id="resultsTitle">Search Results</h2>
+                <button class="btn-clear-inline" onclick="handleClear()">✕ Clear Results</button>
+            </div>
+            <div class="results-grid" id="resultsGrid"></div>
+        </div>
+    </section>
+
+    <!-- ====== FEATURED SECTION ====== -->
+    <section class="featured-section" id="featuredSection">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">Handpicked for You</p>
+                <h2 class="section-title">Featured Destinations</h2>
+                <p class="section-subtitle">Explore our most-loved categories</p>
+            </div>
+            <div class="category-grid">
+                <div class="category-card" onclick="quickSearch('beach')">
+                    <div class="category-img"
+                        style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80')">
+                    </div>
+                    <div class="category-info">
+                        <h3>Beaches</h3>
+                        <p>Crystal waters & golden sands</p>
+                        <span class="category-cta">Explore →</span>
+                    </div>
+                </div>
+                <div class="category-card" onclick="quickSearch('temple')">
+                    <div class="category-img"
+                        style="background-image:url('https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&q=80')">
+                    </div>
+                    <div class="category-info">
+                        <h3>Temples</h3>
+                        <p>Ancient wonders & sacred sites</p>
+                        <span class="category-cta">Explore →</span>
+                    </div>
+                </div>
+                <div class="category-card" onclick="quickSearch('country')">
+                    <div class="category-img"
+                        style="background-image:url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&q=80')">
+                    </div>
+                    <div class="category-info">
+                        <h3>Countries</h3>
+                        <p>Whole nations waiting to be explored</p>
+                        <span class="category-cta">Explore →</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== STATS SECTION ====== -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Countries Covered</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">200+</span>
+                    <span class="stat-label">Curated Destinations</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">10K+</span>
+                    <span class="stat-label">Happy Travellers</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">5★</span>
+                    <span class="stat-label">Average Rating</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">✦ Wanderlust</a>
+                    <p>Inspiring journeys, one destination at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#" onclick="quickSearch('beach')">Beaches</a></li>
+                        <li><a href="#" onclick="quickSearch('temple')">Temples</a></li>
+                        <li><a href="#" onclick="quickSearch('country')">Countries</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Wanderlust Travel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
